@@ -1,0 +1,30 @@
+"""Atividade Discord
+
+Faça um programa para imprimir:
+1
+2 2
+3 3 3
+4 4 4 4
+...
+n n n n n n n 
+Para um n informado pelo usuário. Use uma função que receba um valor n inteiro e imprima até a n-ésima linha.
+"""
+
+# Cria a função e informa a variavel/parametro n para o n° 
+def imprimir_sequencia(n):
+
+    # for para percorrer os n°s de 1 ate n
+    # 1 para designar onde a sequencia começa
+    # n + 1 - indica onde a sequência termina
+    for i in range(1, n + 1):
+
+        # str transforma o indice/elemento em texto
+        # + " " acrescenta um espaço depois do n°
+        # * i repete esse texto a qtd de vezes indicada por i
+        print((str(i) + " ") * i)
+
+# entrada de um n° pelo usuario 
+numero = int(input("Digite um número inteiro: "))
+
+# imprime o resultado
+imprimir_sequencia(numero)
